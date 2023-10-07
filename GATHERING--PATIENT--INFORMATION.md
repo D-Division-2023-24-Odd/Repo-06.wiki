@@ -1,25 +1,21 @@
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|   
-|`    STUDENT  NAME          `|` ROLL NO`|`     SRN        `|`       YOUTUBE  LINK            `|`      COMPONENTS  USED   `|`          SUMMERRY            `|   
-|------------------------- -----------------------------------------------------------------------------------------------------------------------------------------|    
-|------------------------- -----------------------------------------------------------------------------------------------------------------------------------------|   
-
-|`    ARPITA MOHAN SAKHE     `|`   440    `|`  01FE23BBT039  `|`                              `|`  Switch, PVC pipe, Wire, `|`   Automatic Blood pressure 
- `|   
-|`                         `|`        `|`              `|`                              `|`  DC motor, Circular      `|`      Monitoring Machine     `|   
-|`                         `|`        `|`              `|`                              `|` cardboard, LED bulb      `|    
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------| 
-
-|` VRASHABHA  S  VASTRAD     `|`   438    `|`  01FE23BME108  `|`                              `|`  MB13, DC Jack (female),  `|` In this model we will        `|     
-|`                         `|`        `|`              `|`                              `|`4 volt battery, RVB2 1m  `|` be showing how head massage`|  
-|`                         `|`        `|`              `|`                              `|`core wire, plastic gear motor`|`   mechine works          `|   
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|     
-
-|` MUJAMMIL  ATTAR           `|`   445    `|`  01FE23BCV065  `|`                             `|`   PVC pipe, Battry, Switch  `|`  This Machine is used for  
- `|   
-|`                         `|`        `|`              `|`                             `|`    DC motor,                `|`   Legs  &  Bones  massage   `|
-
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|  
-|` KRISSHNA  SHANKAR  HOTTI  `|`   435    `|`  01FE23BME105  `|`                              `|` PVC pipe, Battery, Elemiter `|`   This Machine is used for `|   
-|`                         `|`        `|`              `|`                              `|` DC Motor,  Wire,            `|`   Head  &  Bone  massage   `|   
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-
+| ROLL NO |   STUDENT  NAME   |            YOUTUBE    LINK                       |    COMPONENTS   USED    |            SUMMERY          |
+| ------- | ----------------- | ------------------------------------------------ | ----------------------- | --------------------------- |
+|         |                   |                                                  |                         |                             |
+|  440    |  ARPITA. M. SAKHE | https://youtu.be/zsOETvtz8uY?si=F55AV1leyJWleE7l | Switch, PVC pipe,       |  Automatic Blood pressure   |
+|         |                   |                                                  | Wire, DC motor,         |    Monitoring Machine       |
+|         |                   |                                                  | Circular, Cardboard,    |                             |
+|         |                   |                                                  | LED bulb.               |                             |
+|         |                   |                                                  |                         |                             |
+|  438    |  VRASHABHA. S.    |                                                  | MB13, DC Jack (female), | In this model we will be    |
+|         |     VASTRAD.      |                                                  | 4 Volt battery, RVB2 1m | showing how head Massage    |
+|         |                   |                                                  | core wire, plastic gear |  Machine works.             |
+|         |                   |                                                  |    motor.               |                             |
+|         |                   |                                                  |                         |                             |
+|  445    | MUJAMMIL.  ATTAR. |                                                  |                         |                             |
+|         |                   |                                                  |                         |                             |
+|         |                   |                                                  |                         |                             |
+|         |                   |                                                  |                         |                             |
+|         |                   |                                                  |                         |                             |
+|  435    | KRISHNA. S. HOTTI.|                                                  | PVC pipe, Battery, Wire,| This machine is used for    |
+|         |                   |                                                  | DC Motor, Elemiter.     | Head & Bone massage.        |
+|         |                   |                                                  |                         |                             |
