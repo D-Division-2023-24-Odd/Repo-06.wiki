@@ -16,6 +16,6 @@
 |         |                   |                                                  |                         |                             |
 |         |                   |                                                  |                         |                             |
 |         |                   |                                                  |                         |                             |
-|  435    | KRISHNA. S. HOTTI.|                                                  | PVC pipe, Battery, Wire,| This machine is used for    |
+|  435    | KRISHNA. S. HOTTI.| https://youtu.be/_GHsyB4m2sI?si=3YULBxkrxEyK8O1t | PVC pipe, Battery, Wire,| This machine is used for    |
 |         |                   |                                                  | DC Motor, Elemiter.     | Head & Bone massage.        |
 |         |                   |                                                  |                         |                             |
