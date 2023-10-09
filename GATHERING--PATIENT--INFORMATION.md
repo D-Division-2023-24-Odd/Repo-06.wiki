@@ -6,7 +6,7 @@
 |         |                   |                                                  | Circular, Cardboard,    |                             |
 |         |                   |                                                  | LED bulb.               |                             |
 |         |                   |                                                  |                         |                             |
-|  438    |  VRASHABHA. S.    |                                                  | MB13, DC Jack (female), | In this model we will be    |
+|  438    |  VRASHABHA. S.    | https://youtu.be/boZao7DMhT4?si=hPBzk4mrDakfSRR7 | MB13, DC Jack (female), | In this model we will be    |
 |         |     VASTRAD.      |                                                  | 4 Volt battery, RVB2 1m | showing how head Massage    |
 |         |                   |                                                  | core wire, plastic gear |  Machine works.             |
 |         |                   |                                                  |    motor.               |                             |
