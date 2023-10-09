@@ -11,10 +11,11 @@
 |         |                   |                                                  | core wire, plastic gear |  Machine works.             |
 |         |                   |                                                  |    motor.               |                             |
 |         |                   |                                                  |                         |                             |
-|  445    | MUJAMMIL.  ATTAR. |                                                  |                         |                             |
-|         |                   |                                                  |                         |                             |
-|         |                   |                                                  |                         |                             |
-|         |                   |                                                  |                         |                             |
+|  445    | MUJAMMIL.  ATTAR. |                                                  | DC motor(326v) net board| In this project we will     |
+|         |                   |                                                  | LED bulb, circular card | show you how, BODY MASSAGER |
+|         |                   |                                                  | -board, PVC pipe 25mm,  |  at home could be made.     |
+|         |                   |                                                  | 3.7 LION battery,TP4056 |                             |
+|         |                   |                                                  | module, set of wires.   |                             |
 |         |                   |                                                  |                         |                             |
 |  435    | KRISHNA. S. HOTTI.| https://youtu.be/_GHsyB4m2sI?si=3YULBxkrxEyK8O1t | PVC pipe, Battery, Wire,| This machine is used for    |
 |         |                   |                                                  | DC Motor, Elemiter.     | Head & Bone massage.        |
