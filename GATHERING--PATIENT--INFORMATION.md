@@ -11,7 +11,7 @@
 |         |                   |                                                  | core wire, plastic gear |  Machine works.             |
 |         |                   |                                                  |    motor.               |                             |
 |         |                   |                                                  |                         |                             |
-|  445    | MUJAMMIL.  ATTAR. |                                                  | DC motor(326v) net board| In this project we will     |
+|  445    | MUJAMMIL.  ATTAR. | https://youtu.be/sepeXYHvEK0?si=X5WPvnk0Glz8sJ_V | DC motor(326v) net board| In this project we will     |
 |         |                   |                                                  | LED bulb, circular card | show you how, BODY MASSAGER |
 |         |                   |                                                  | -board, PVC pipe 25mm,  |  at home could be made.     |
 |         |                   |                                                  | 3.7 LION battery,TP4056 |                             |
